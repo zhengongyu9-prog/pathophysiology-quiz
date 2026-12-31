@@ -1,0 +1,19 @@
+{
+  "name": "病理生理学刷题",
+  "short_name": "病生刷题",
+  "description": "病理生理学刷题：16 章 + 2 套综合练习共 3696 题，含原解析，支持离线缓存、闪卡背题与错题本。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fd",
+  "theme_color": "#c0392b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
